@@ -7,18 +7,6 @@
    "added": "2026-10-13"
   },
   {
-   "keyword": "작은 물고기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "물고기 잡는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "수족관 물고기 꿈",
    "category": "동물",
    "source": "suggest",
@@ -9917,6 +9905,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-11-29"
+  },
+  {
+   "keyword": "물고기 놓치는 꿈",
+   "category": "행동",
+   "source": "related",
+   "added": "2026-11-29"
+  },
+  {
+   "keyword": "물고기 떼 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-11-29"
   }
  ],
  "done": [
@@ -11147,6 +11147,16 @@
   },
   {
    "keyword": "황금물고기 꿈",
+   "category": "동물",
+   "date": "2026-11-29"
+  },
+  {
+   "keyword": "물고기 잡는 꿈",
+   "category": "행동",
+   "date": "2026-11-29"
+  },
+  {
+   "keyword": "작은 물고기 꿈",
    "category": "동물",
    "date": "2026-11-29"
   }
