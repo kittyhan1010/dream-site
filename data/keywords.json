@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "황금 잉어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "큰 잉어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "잉어 꿈 줍는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "큰 거북이 꿈",
    "category": "동물",
    "source": "suggest",
@@ -9983,6 +9965,36 @@
    "category": "동물",
    "source": "related",
    "added": "2026-11-29"
+  },
+  {
+   "keyword": "잉어 낚는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-11-30"
+  },
+  {
+   "keyword": "강물 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-11-30"
+  },
+  {
+   "keyword": "잉어 태몽 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-11-30"
+  },
+  {
+   "keyword": "물고기 줍는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-11-30"
+  },
+  {
+   "keyword": "돈 줍는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-11-30"
   }
  ],
  "done": [
@@ -11238,6 +11250,21 @@
   },
   {
    "keyword": "비단 잉어 꿈",
+   "category": "동물",
+   "date": "2026-11-30"
+  },
+  {
+   "keyword": "큰 잉어 꿈",
+   "category": "동물",
+   "date": "2026-11-30"
+  },
+  {
+   "keyword": "황금 잉어 꿈",
+   "category": "동물",
+   "date": "2026-11-30"
+  },
+  {
+   "keyword": "잉어 꿈 줍는 꿈",
    "category": "동물",
    "date": "2026-11-30"
   }
