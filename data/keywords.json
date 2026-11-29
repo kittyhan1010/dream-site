@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "고양이 꿈해몽 핥는 믄 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-13"
-  },
-  {
-   "keyword": "수족관 물고기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "비단 잉어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "황금 잉어 꿈",
    "category": "동물",
    "source": "suggest",
@@ -11243,6 +11225,21 @@
    "keyword": "작은 물고기 꿈",
    "category": "동물",
    "date": "2026-11-29"
+  },
+  {
+   "keyword": "수족관 물고기 꿈",
+   "category": "동물",
+   "date": "2026-11-30"
+  },
+  {
+   "keyword": "고양이 꿈해몽 핥는 믄 꿈",
+   "category": "동물",
+   "date": "2026-11-30"
+  },
+  {
+   "keyword": "비단 잉어 꿈",
+   "category": "동물",
+   "date": "2026-11-30"
   }
  ],
  "failed": [
