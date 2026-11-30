@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "큰 거북이 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "바다거북이 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "거북이 꿈보는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "거북이 꿈해몽 죽이는 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10043,6 +10025,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-11-30"
+  },
+  {
+   "keyword": "새끼 거북이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-01"
+  },
+  {
+   "keyword": "거북이 알 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-01"
+  },
+  {
+   "keyword": "금거북이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-01"
   }
  ],
  "done": [
@@ -11315,6 +11315,21 @@
    "keyword": "잉어 꿈 줍는 꿈",
    "category": "동물",
    "date": "2026-11-30"
+  },
+  {
+   "keyword": "거북이 꿈보는 꿈",
+   "category": "동물",
+   "date": "2026-12-01"
+  },
+  {
+   "keyword": "바다거북이 꿈",
+   "category": "동물",
+   "date": "2026-12-01"
+  },
+  {
+   "keyword": "큰 거북이 꿈",
+   "category": "동물",
+   "date": "2026-12-01"
   }
  ],
  "failed": [
