@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "거북이 꿈해몽 죽이는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "거북이 꿈해몽 풀어주는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "새 신발 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "새 나오는 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10043,6 +10025,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-01"
+  },
+  {
+   "keyword": "구두 꿈",
+   "category": "사물",
+   "source": "related",
+   "added": "2026-12-01"
+  },
+  {
+   "keyword": "운동화 꿈",
+   "category": "사물",
+   "source": "related",
+   "added": "2026-12-01"
   }
  ],
  "done": [
@@ -11328,6 +11322,21 @@
   },
   {
    "keyword": "큰 거북이 꿈",
+   "category": "동물",
+   "date": "2026-12-01"
+  },
+  {
+   "keyword": "새 신발 꿈",
+   "category": "사물",
+   "date": "2026-12-01"
+  },
+  {
+   "keyword": "거북이 꿈해몽 죽이는 꿈",
+   "category": "동물",
+   "date": "2026-12-01"
+  },
+  {
+   "keyword": "거북이 꿈해몽 풀어주는 꿈",
    "category": "동물",
    "date": "2026-12-01"
   }
