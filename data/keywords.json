@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "새 자동차 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "까치 나오는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "까치 떼 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "까치 잡는 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10109,6 +10091,36 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-02"
+  },
+  {
+   "keyword": "흰 까치 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "새 떼 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "까마귀 떼 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "차 도둑맞는 꿈",
+   "category": "사물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "외제차 타는 꿈",
+   "category": "사물",
+   "source": "related",
+   "added": "2026-12-02"
   }
  ],
  "done": [
@@ -11425,6 +11437,21 @@
   {
    "keyword": "검은새 꿈",
    "category": "동물",
+   "date": "2026-12-02"
+  },
+  {
+   "keyword": "까치 나오는 꿈",
+   "category": "동물",
+   "date": "2026-12-02"
+  },
+  {
+   "keyword": "까치 떼 꿈",
+   "category": "동물",
+   "date": "2026-12-02"
+  },
+  {
+   "keyword": "새 자동차 꿈",
+   "category": "사물",
    "date": "2026-12-02"
   }
  ],
