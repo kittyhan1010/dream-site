@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "새 나오는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "큰 새 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "검은새 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "새 자동차 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10103,6 +10085,30 @@
    "category": "사물",
    "source": "related",
    "added": "2026-12-01"
+  },
+  {
+   "keyword": "새 알 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "앵무새 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "학 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
+  },
+  {
+   "keyword": "부엉이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-02"
   }
  ],
  "done": [
@@ -11405,6 +11411,21 @@
    "keyword": "거북이 꿈해몽 풀어주는 꿈",
    "category": "동물",
    "date": "2026-12-01"
+  },
+  {
+   "keyword": "새 나오는 꿈",
+   "category": "동물",
+   "date": "2026-12-02"
+  },
+  {
+   "keyword": "큰 새 꿈",
+   "category": "동물",
+   "date": "2026-12-02"
+  },
+  {
+   "keyword": "검은새 꿈",
+   "category": "동물",
+   "date": "2026-12-02"
   }
  ],
  "failed": [
