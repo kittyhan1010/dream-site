@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "까치 잡는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "까치 가 죽는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "죽은 까치 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "까마귀 까치 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10145,6 +10127,36 @@
    "category": "사물",
    "source": "related",
    "added": "2026-12-02"
+  },
+  {
+   "keyword": "새장 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-03"
+  },
+  {
+   "keyword": "참새 잡는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-03"
+  },
+  {
+   "keyword": "죽은 새 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-03"
+  },
+  {
+   "keyword": "죽은 까마귀 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-03"
+  },
+  {
+   "keyword": "새가 죽는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-03"
   }
  ],
  "done": [
@@ -11477,6 +11489,21 @@
    "keyword": "새 자동차 꿈",
    "category": "사물",
    "date": "2026-12-02"
+  },
+  {
+   "keyword": "까치 잡는 꿈",
+   "category": "동물",
+   "date": "2026-12-03"
+  },
+  {
+   "keyword": "죽은 까치 꿈",
+   "category": "동물",
+   "date": "2026-12-03"
+  },
+  {
+   "keyword": "까치 가 죽는 꿈",
+   "category": "동물",
+   "date": "2026-12-03"
   }
  ],
  "failed": [
