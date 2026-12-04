@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "까치꿈 나오는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "꿈속 에서 까마귀 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "새끼 까마귀 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "검은 닭 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10157,6 +10139,30 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-04"
+  },
+  {
+   "keyword": "까치 둥지 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
+  },
+  {
+   "keyword": "까치 우는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
+  },
+  {
+   "keyword": "까마귀 둥지 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
+  },
+  {
+   "keyword": "아기새 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
   }
  ],
  "done": [
@@ -11539,6 +11545,21 @@
    "keyword": "흰 까마귀 꿈",
    "category": "동물",
    "date": "2026-12-04"
+  },
+  {
+   "keyword": "까치꿈 나오는 꿈",
+   "category": "동물",
+   "date": "2026-12-05"
+  },
+  {
+   "keyword": "꿈속 에서 까마귀 꿈",
+   "category": "동물",
+   "date": "2026-12-05"
+  },
+  {
+   "keyword": "새끼 까마귀 꿈",
+   "category": "동물",
+   "date": "2026-12-05"
   }
  ],
  "failed": [
