@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "검은 닭 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "죽은 닭 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "하얀 닭 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "삶은 닭 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10163,6 +10145,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-05"
+  },
+  {
+   "keyword": "닭 잡는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
+  },
+  {
+   "keyword": "닭고기 먹는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
+  },
+  {
+   "keyword": "수탉 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-05"
   }
  ],
  "done": [
@@ -11558,6 +11558,21 @@
   },
   {
    "keyword": "새끼 까마귀 꿈",
+   "category": "동물",
+   "date": "2026-12-05"
+  },
+  {
+   "keyword": "검은 닭 꿈",
+   "category": "동물",
+   "date": "2026-12-05"
+  },
+  {
+   "keyword": "죽은 닭 꿈",
+   "category": "동물",
+   "date": "2026-12-05"
+  },
+  {
+   "keyword": "하얀 닭 꿈",
    "category": "동물",
    "date": "2026-12-05"
   }
