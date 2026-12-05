@@ -1,18 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "삶은 닭 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "많은 닭 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "양산동 닭 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10163,6 +10151,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-05"
+  },
+  {
+   "keyword": "닭장 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-06"
+  },
+  {
+   "keyword": "백숙 먹는 꿈",
+   "category": "음식",
+   "source": "related",
+   "added": "2026-12-06"
+  },
+  {
+   "keyword": "삼계탕 꿈",
+   "category": "음식",
+   "source": "related",
+   "added": "2026-12-06"
   }
  ],
  "done": [
@@ -11575,6 +11581,16 @@
    "keyword": "하얀 닭 꿈",
    "category": "동물",
    "date": "2026-12-05"
+  },
+  {
+   "keyword": "많은 닭 꿈",
+   "category": "동물",
+   "date": "2026-12-06"
+  },
+  {
+   "keyword": "삶은 닭 꿈",
+   "category": "음식",
+   "date": "2026-12-06"
   }
  ],
  "failed": [
