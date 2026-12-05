@@ -7,18 +7,6 @@
    "added": "2026-10-14"
   },
   {
-   "keyword": "닭꿈안는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "검은 소 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
    "keyword": "누런 소 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10169,6 +10157,12 @@
    "category": "음식",
    "source": "related",
    "added": "2026-12-06"
+  },
+  {
+   "keyword": "흰 소 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-06"
   }
  ],
  "done": [
@@ -11590,6 +11584,16 @@
   {
    "keyword": "삶은 닭 꿈",
    "category": "음식",
+   "date": "2026-12-06"
+  },
+  {
+   "keyword": "검은 소 꿈",
+   "category": "동물",
+   "date": "2026-12-06"
+  },
+  {
+   "keyword": "닭꿈안는 꿈",
+   "category": "동물",
    "date": "2026-12-06"
   }
  ],
