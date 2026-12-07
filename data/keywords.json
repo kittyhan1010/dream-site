@@ -7,18 +7,6 @@
    "added": "2026-10-14"
   },
   {
-   "keyword": "갈색 말 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "검은 말 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "하얀 말 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10175,6 +10163,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-07"
+  },
+  {
+   "keyword": "망아지 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-08"
+  },
+  {
+   "keyword": "흑마 태몽 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-08"
   }
  ],
  "done": [
@@ -11627,6 +11627,16 @@
    "keyword": "죽은 소 꿈",
    "category": "동물",
    "date": "2026-12-07"
+  },
+  {
+   "keyword": "갈색 말 꿈",
+   "category": "동물",
+   "date": "2026-12-08"
+  },
+  {
+   "keyword": "검은 말 꿈",
+   "category": "동물",
+   "date": "2026-12-08"
   }
  ],
  "failed": [
