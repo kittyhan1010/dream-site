@@ -7,18 +7,6 @@
    "added": "2026-10-14"
   },
   {
-   "keyword": "새끼 곰 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "갈색 곰 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "거대한 곰 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10193,6 +10181,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-10"
+  },
+  {
+   "keyword": "곰 안는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-11"
+  },
+  {
+   "keyword": "연어 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-11"
   }
  ],
  "done": [
@@ -11675,6 +11675,16 @@
    "keyword": "말 꿈해몽새끼를낫는 꿈",
    "category": "동물",
    "date": "2026-12-10"
+  },
+  {
+   "keyword": "새끼 곰 꿈",
+   "category": "동물",
+   "date": "2026-12-11"
+  },
+  {
+   "keyword": "갈색 곰 꿈",
+   "category": "동물",
+   "date": "2026-12-11"
   }
  ],
  "failed": [
