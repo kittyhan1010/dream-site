@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "양산동 닭 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-14"
-  },
-  {
-   "keyword": "아기곰 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "저승 사자 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "암 사자 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10223,6 +10205,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-12"
+  },
+  {
+   "keyword": "판다 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-12"
+  },
+  {
+   "keyword": "곰 인형 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-12"
   }
  ],
  "done": [
@@ -11720,6 +11714,16 @@
    "keyword": "거대한 곰 꿈",
    "category": "동물",
    "date": "2026-12-12"
+  },
+  {
+   "keyword": "아기곰 꿈",
+   "category": "동물",
+   "date": "2026-12-12"
+  },
+  {
+   "keyword": "저승 사자 꿈",
+   "category": "사람",
+   "date": "2026-12-12"
   }
  ],
  "failed": [
@@ -11746,6 +11750,12 @@
    "category": "동물",
    "date": "2026-11-20",
    "reason": "검색 자동완성 잡음(지명/술 이름+개 꿈)으로 보여 꿈해몽 원고로 쓸 의미가 없음"
+  },
+  {
+   "keyword": "양산동 닭 꿈",
+   "category": "동물",
+   "date": "2026-12-12",
+   "reason": "지명+닭 꿈: 검색 자동완성 잡음으로 보이며 닭 꿈 페이지와 내용이 겹침"
   }
  ],
  "expanded": [
