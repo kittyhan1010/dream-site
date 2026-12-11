@@ -7,12 +7,6 @@
    "added": "2026-10-14"
   },
   {
-   "keyword": "거대한 곰 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "아기곰 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10223,6 +10217,12 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-11"
+  },
+  {
+   "keyword": "곰 등에 타는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-12"
   }
  ],
  "done": [
@@ -11715,6 +11715,11 @@
    "keyword": "갈색 곰 꿈",
    "category": "동물",
    "date": "2026-12-11"
+  },
+  {
+   "keyword": "거대한 곰 꿈",
+   "category": "동물",
+   "date": "2026-12-12"
   }
  ],
  "failed": [
