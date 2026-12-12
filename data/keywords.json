@@ -7,18 +7,6 @@
    "added": "2026-10-15"
   },
   {
-   "keyword": "원숭이 꿈 로또 당첨 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "검은 거미 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "큰거미 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10259,6 +10247,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-13"
+  },
+  {
+   "keyword": "거미줄 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-13"
+  },
+  {
+   "keyword": "흰 거미 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-13"
+  },
+  {
+   "keyword": "황금 원숭이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-13"
   }
  ],
  "done": [
@@ -11774,6 +11780,16 @@
   },
   {
    "keyword": "암 사자 꿈",
+   "category": "동물",
+   "date": "2026-12-13"
+  },
+  {
+   "keyword": "검은 거미 꿈",
+   "category": "동물",
+   "date": "2026-12-13"
+  },
+  {
+   "keyword": "원숭이 꿈 로또 당첨 꿈",
    "category": "동물",
    "date": "2026-12-13"
   }
