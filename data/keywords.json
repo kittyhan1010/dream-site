@@ -7,18 +7,6 @@
    "added": "2026-10-15"
   },
   {
-   "keyword": "큰거미 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "엄청 큰 벌 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "대왕 벌 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10295,6 +10283,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-13"
+  },
+  {
+   "keyword": "말벌 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-14"
+  },
+  {
+   "keyword": "벌집 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-14"
+  },
+  {
+   "keyword": "타란툴라 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-14"
   }
  ],
  "done": [
@@ -11822,6 +11828,16 @@
    "keyword": "원숭이 꿈 로또 당첨 꿈",
    "category": "동물",
    "date": "2026-12-13"
+  },
+  {
+   "keyword": "엄청 큰 벌 꿈",
+   "category": "동물",
+   "date": "2026-12-14"
+  },
+  {
+   "keyword": "큰거미 꿈",
+   "category": "동물",
+   "date": "2026-12-14"
   }
  ],
  "failed": [
