@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "호랑이 사자 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "대왕 벌 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "큰 벌 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "죽은 벌 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10301,6 +10283,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-14"
+  },
+  {
+   "keyword": "벌에 쏘이는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-14"
+  },
+  {
+   "keyword": "맹수에게 물리는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-14"
   }
  ],
  "done": [
@@ -11836,6 +11830,21 @@
   },
   {
    "keyword": "큰거미 꿈",
+   "category": "동물",
+   "date": "2026-12-14"
+  },
+  {
+   "keyword": "대왕 벌 꿈",
+   "category": "동물",
+   "date": "2026-12-14"
+  },
+  {
+   "keyword": "큰 벌 꿈",
+   "category": "동물",
+   "date": "2026-12-14"
+  },
+  {
+   "keyword": "호랑이 사자 꿈",
    "category": "동물",
    "date": "2026-12-14"
   }
