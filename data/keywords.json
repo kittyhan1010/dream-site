@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "죄 와 벌 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "머리에 벌 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "벌 꿈 꿀먹는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "호랑나비 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10307,6 +10289,12 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-14"
+  },
+  {
+   "keyword": "재판 받는 꿈",
+   "category": "사건",
+   "source": "related",
+   "added": "2026-12-15"
   }
  ],
  "done": [
@@ -11868,6 +11856,21 @@
   {
    "keyword": "집에 벌 꿈",
    "category": "동물",
+   "date": "2026-12-15"
+  },
+  {
+   "keyword": "죄 와 벌 꿈",
+   "category": "사건",
+   "date": "2026-12-15"
+  },
+  {
+   "keyword": "머리에 벌 꿈",
+   "category": "동물",
+   "date": "2026-12-15"
+  },
+  {
+   "keyword": "벌 꿈 꿀먹는 꿈",
+   "category": "음식",
    "date": "2026-12-15"
   }
  ],
