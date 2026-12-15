@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "대왕 지네 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "검은 지네 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "하얀 지네 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "큰 지네 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10301,6 +10283,30 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-16"
+  },
+  {
+   "keyword": "지네에게 물리는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-16"
+  },
+  {
+   "keyword": "두꺼비 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-16"
+  },
+  {
+   "keyword": "붉은 지네 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-16"
+  },
+  {
+   "keyword": "하얀 거미 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-16"
   }
  ],
  "done": [
@@ -11891,6 +11897,21 @@
   },
   {
    "keyword": "검은나비 꿈",
+   "category": "동물",
+   "date": "2026-12-16"
+  },
+  {
+   "keyword": "대왕 지네 꿈",
+   "category": "동물",
+   "date": "2026-12-16"
+  },
+  {
+   "keyword": "검은 지네 꿈",
+   "category": "동물",
+   "date": "2026-12-16"
+  },
+  {
+   "keyword": "하얀 지네 꿈",
    "category": "동물",
    "date": "2026-12-16"
   }
