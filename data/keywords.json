@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "호랑나비 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "노란 나비 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "검은나비 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
    "keyword": "대왕 지네 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10307,6 +10289,18 @@
    "category": "사건",
    "source": "related",
    "added": "2026-12-15"
+  },
+  {
+   "keyword": "나비 떼 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-16"
+  },
+  {
+   "keyword": "흰 나비 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-16"
   }
  ],
  "done": [
@@ -11884,6 +11878,21 @@
    "keyword": "벌 꿈 꿀먹는 꿈",
    "category": "음식",
    "date": "2026-12-15"
+  },
+  {
+   "keyword": "호랑나비 꿈",
+   "category": "동물",
+   "date": "2026-12-16"
+  },
+  {
+   "keyword": "노란 나비 꿈",
+   "category": "동물",
+   "date": "2026-12-16"
+  },
+  {
+   "keyword": "검은나비 꿈",
+   "category": "동물",
+   "date": "2026-12-16"
   }
  ],
  "failed": [
