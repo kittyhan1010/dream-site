@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "큰 지네 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "지네꿈죽이는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-15"
-  },
-  {
-   "keyword": "엄청 큰 구렁이 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "검은 구렁이 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10325,6 +10307,12 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-16"
+  },
+  {
+   "keyword": "바퀴벌레 죽이는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-17"
   }
  ],
  "done": [
@@ -11932,6 +11920,21 @@
    "keyword": "하얀 지네 꿈",
    "category": "동물",
    "date": "2026-12-16"
+  },
+  {
+   "keyword": "큰 지네 꿈",
+   "category": "동물",
+   "date": "2026-12-17"
+  },
+  {
+   "keyword": "지네꿈죽이는 꿈",
+   "category": "동물",
+   "date": "2026-12-17"
+  },
+  {
+   "keyword": "엄청 큰 구렁이 꿈",
+   "category": "동물",
+   "date": "2026-12-17"
   }
  ],
  "failed": [
