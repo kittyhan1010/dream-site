@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "악어꿈 로또 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "악어꿈 악어 본 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "거대한 상어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "고래 상어 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10403,6 +10385,36 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-18"
+  },
+  {
+   "keyword": "황금 악어 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-18"
+  },
+  {
+   "keyword": "하얀 악어 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-18"
+  },
+  {
+   "keyword": "검은 악어 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-18"
+  },
+  {
+   "keyword": "상어에게 쫓기는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-18"
+  },
+  {
+   "keyword": "아기 상어 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-18"
   }
  ],
  "done": [
@@ -12053,6 +12065,21 @@
   },
   {
    "keyword": "악어꿈 피 꿈",
+   "category": "동물",
+   "date": "2026-12-18"
+  },
+  {
+   "keyword": "악어꿈 로또 꿈",
+   "category": "동물",
+   "date": "2026-12-18"
+  },
+  {
+   "keyword": "악어꿈 악어 본 꿈",
+   "category": "동물",
+   "date": "2026-12-18"
+  },
+  {
+   "keyword": "거대한 상어 꿈",
    "category": "동물",
    "date": "2026-12-18"
   }
