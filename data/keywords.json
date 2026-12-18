@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "고래 상어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "철갑 상어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "큰 상어 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "죽은 상어 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10415,6 +10397,30 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-18"
+  },
+  {
+   "keyword": "상어와 헤엄치는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-19"
+  },
+  {
+   "keyword": "물고기 알 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-19"
+  },
+  {
+   "keyword": "상어에게 물리는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-19"
+  },
+  {
+   "keyword": "작은 상어 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-19"
   }
  ],
  "done": [
@@ -12082,6 +12088,21 @@
    "keyword": "거대한 상어 꿈",
    "category": "동물",
    "date": "2026-12-18"
+  },
+  {
+   "keyword": "고래 상어 꿈",
+   "category": "동물",
+   "date": "2026-12-19"
+  },
+  {
+   "keyword": "철갑 상어 꿈",
+   "category": "동물",
+   "date": "2026-12-19"
+  },
+  {
+   "keyword": "큰 상어 꿈",
+   "category": "동물",
+   "date": "2026-12-19"
   }
  ],
  "failed": [
