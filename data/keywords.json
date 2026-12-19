@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "혹등고래 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "대왕고래 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "흰 토끼 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "갈색 토끼 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10433,6 +10415,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-20"
+  },
+  {
+   "keyword": "고래 타는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-20"
+  },
+  {
+   "keyword": "아기 토끼 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-20"
   }
  ],
  "done": [
@@ -12143,6 +12137,21 @@
   },
   {
    "keyword": "상어꿈 피나는 꿈",
+   "category": "동물",
+   "date": "2026-12-20"
+  },
+  {
+   "keyword": "대왕고래 꿈",
+   "category": "동물",
+   "date": "2026-12-20"
+  },
+  {
+   "keyword": "혹등고래 꿈",
+   "category": "동물",
+   "date": "2026-12-20"
+  },
+  {
+   "keyword": "흰 토끼 꿈",
    "category": "동물",
    "date": "2026-12-20"
   }
