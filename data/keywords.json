@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "상어꿈 피나는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "엄청 큰 고래 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "큰 고래 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "혹등고래 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10433,6 +10415,12 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-19"
+  },
+  {
+   "keyword": "하늘을 나는 고래 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-20"
   }
  ],
  "done": [
@@ -12130,6 +12118,21 @@
    "keyword": "엄청 큰 상어 꿈",
    "category": "동물",
    "date": "2026-12-19"
+  },
+  {
+   "keyword": "큰 고래 꿈",
+   "category": "동물",
+   "date": "2026-12-20"
+  },
+  {
+   "keyword": "엄청 큰 고래 꿈",
+   "category": "동물",
+   "date": "2026-12-20"
+  },
+  {
+   "keyword": "상어꿈 피나는 꿈",
+   "category": "동물",
+   "date": "2026-12-20"
   }
  ],
  "failed": [
