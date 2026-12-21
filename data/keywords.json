@@ -7,24 +7,6 @@
    "added": "2026-10-16"
   },
   {
-   "keyword": "토끼꿈내보내는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "토끼 죽이는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "흰 여우 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "붉은 여우 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10445,6 +10427,30 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-21"
+  },
+  {
+   "keyword": "사냥하는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-22"
+  },
+  {
+   "keyword": "토끼 고기 먹는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-22"
+  },
+  {
+   "keyword": "토끼 잡는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-22"
+  },
+  {
+   "keyword": "여우 잡는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-22"
   }
  ],
  "done": [
@@ -12187,6 +12193,21 @@
    "keyword": "새끼 토끼 꿈",
    "category": "동물",
    "date": "2026-12-21"
+  },
+  {
+   "keyword": "토끼 죽이는 꿈",
+   "category": "동물",
+   "date": "2026-12-22"
+  },
+  {
+   "keyword": "토끼꿈내보내는 꿈",
+   "category": "동물",
+   "date": "2026-12-22"
+  },
+  {
+   "keyword": "흰 여우 꿈",
+   "category": "동물",
+   "date": "2026-12-22"
   }
  ],
  "failed": [
