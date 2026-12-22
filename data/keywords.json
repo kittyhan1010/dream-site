@@ -7,18 +7,6 @@
    "added": "2026-10-16"
   },
   {
-   "keyword": "큰 여우 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "북극 여우 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "여우 꿈에나오는 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10433,6 +10421,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-23"
+  },
+  {
+   "keyword": "북극곰 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-23"
+  },
+  {
+   "keyword": "빙하 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-23"
+  },
+  {
+   "keyword": "여우에게 물리는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-23"
   }
  ],
  "done": [
@@ -12208,6 +12214,16 @@
   },
   {
    "keyword": "사막 여우 꿈",
+   "category": "동물",
+   "date": "2026-12-23"
+  },
+  {
+   "keyword": "북극 여우 꿈",
+   "category": "동물",
+   "date": "2026-12-23"
+  },
+  {
+   "keyword": "큰 여우 꿈",
    "category": "동물",
    "date": "2026-12-23"
   }
