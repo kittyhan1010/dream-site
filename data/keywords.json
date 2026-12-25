@@ -1,18 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "새끼 코끼리 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
-   "keyword": "흰 코끼리 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-16"
-  },
-  {
    "keyword": "치이카와 코끼리 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10463,6 +10451,12 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-25"
+  },
+  {
+   "keyword": "흰 호랑이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-26"
   }
  ],
  "done": [
@@ -12295,6 +12289,16 @@
    "keyword": "많은 코끼리 꿈",
    "category": "동물",
    "date": "2026-12-25"
+  },
+  {
+   "keyword": "새끼 코끼리 꿈",
+   "category": "동물",
+   "date": "2026-12-26"
+  },
+  {
+   "keyword": "흰 코끼리 꿈",
+   "category": "동물",
+   "date": "2026-12-26"
   }
  ],
  "failed": [
