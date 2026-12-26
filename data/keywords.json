@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "흰 사슴 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "큰 사슴 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "죽은 사슴 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "수사슴 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10457,6 +10439,12 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-27"
+  },
+  {
+   "keyword": "사슴뿔 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-27"
   }
  ],
  "done": [
@@ -12312,6 +12300,21 @@
   },
   {
    "keyword": "치이카와 코끼리 꿈",
+   "category": "동물",
+   "date": "2026-12-27"
+  },
+  {
+   "keyword": "죽은 사슴 꿈",
+   "category": "동물",
+   "date": "2026-12-27"
+  },
+  {
+   "keyword": "큰 사슴 꿈",
+   "category": "동물",
+   "date": "2026-12-27"
+  },
+  {
+   "keyword": "흰 사슴 꿈",
    "category": "동물",
    "date": "2026-12-27"
   }
