@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "쥐떼가 죽는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "쥐떼를 죽이는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "죽은 쥐떼 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "무당 벌레 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10463,6 +10445,30 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-28"
+  },
+  {
+   "keyword": "썩은 음식 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-28"
+  },
+  {
+   "keyword": "쥐떼 퇴치하는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-28"
+  },
+  {
+   "keyword": "쥐가 물에 빠지는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-28"
+  },
+  {
+   "keyword": "쥐약 놓는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-28"
   }
  ],
  "done": [
@@ -12348,6 +12354,21 @@
   },
   {
    "keyword": "수사슴 꿈",
+   "category": "동물",
+   "date": "2026-12-28"
+  },
+  {
+   "keyword": "죽은 쥐떼 꿈",
+   "category": "동물",
+   "date": "2026-12-28"
+  },
+  {
+   "keyword": "쥐떼가 죽는 꿈",
+   "category": "동물",
+   "date": "2026-12-28"
+  },
+  {
+   "keyword": "쥐떼를 죽이는 꿈",
    "category": "동물",
    "date": "2026-12-28"
   }
