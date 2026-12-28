@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "집에 벌레 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "벌레 죽이는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "화장실 벌레 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "꿈해몽 벌레 잡는 꿈",
    "category": "동물",
    "source": "suggest",
@@ -12396,6 +12378,21 @@
   },
   {
    "keyword": "집안 에 벌레 꿈",
+   "category": "동물",
+   "date": "2026-12-29"
+  },
+  {
+   "keyword": "집에 벌레 꿈",
+   "category": "동물",
+   "date": "2026-12-29"
+  },
+  {
+   "keyword": "벌레 죽이는 꿈",
+   "category": "동물",
+   "date": "2026-12-29"
+  },
+  {
+   "keyword": "화장실 벌레 꿈",
    "category": "동물",
    "date": "2026-12-29"
   }
