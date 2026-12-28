@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "무당 벌레 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "집안 에 벌레 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "사슴벌레 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "집에 벌레 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10469,6 +10451,36 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-28"
+  },
+  {
+   "keyword": "반딧불이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "메뚜기 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "장수풍뎅이 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "딱정벌레 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "개미 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-29"
   }
  ],
  "done": [
@@ -12371,6 +12383,21 @@
    "keyword": "쥐떼를 죽이는 꿈",
    "category": "동물",
    "date": "2026-12-28"
+  },
+  {
+   "keyword": "무당 벌레 꿈",
+   "category": "동물",
+   "date": "2026-12-29"
+  },
+  {
+   "keyword": "사슴벌레 꿈",
+   "category": "동물",
+   "date": "2026-12-29"
+  },
+  {
+   "keyword": "집안 에 벌레 꿈",
+   "category": "동물",
+   "date": "2026-12-29"
   }
  ],
  "failed": [
