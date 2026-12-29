@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "음식에 구더기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "하얀 구더기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "옷 에 구더기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "구더기꿈나오는 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10613,6 +10595,30 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-30"
+  },
+  {
+   "keyword": "상한 음식 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
+  },
+  {
+   "keyword": "입에서 벌레 나오는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
+  },
+  {
+   "keyword": "옷장 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
+  },
+  {
+   "keyword": "빨래하는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
   }
  ],
  "done": [
@@ -12558,6 +12564,21 @@
   },
   {
    "keyword": "방안 에 구더기 꿈",
+   "category": "동물",
+   "date": "2026-12-30"
+  },
+  {
+   "keyword": "음식에 구더기 꿈",
+   "category": "동물",
+   "date": "2026-12-30"
+  },
+  {
+   "keyword": "하얀 구더기 꿈",
+   "category": "동물",
+   "date": "2026-12-30"
+  },
+  {
+   "keyword": "옷 에 구더기 꿈",
    "category": "동물",
    "date": "2026-12-30"
   }
