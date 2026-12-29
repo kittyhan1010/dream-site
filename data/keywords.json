@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "꿈해몽 벌레 잡는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "흰 구더기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "방안 에 구더기 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "음식에 구더기 꿈",
    "category": "동물",
    "source": "suggest",
@@ -10613,6 +10595,24 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-29"
+  },
+  {
+   "keyword": "바퀴벌레 잡는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
+  },
+  {
+   "keyword": "파리 잡는 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
+  },
+  {
+   "keyword": "흰 벌레 꿈",
+   "category": "동물",
+   "source": "related",
+   "added": "2026-12-30"
   }
  ],
  "done": [
@@ -12545,6 +12545,21 @@
    "keyword": "화장실 벌레 꿈",
    "category": "동물",
    "date": "2026-12-29"
+  },
+  {
+   "keyword": "꿈해몽 벌레 잡는 꿈",
+   "category": "동물",
+   "date": "2026-12-30"
+  },
+  {
+   "keyword": "흰 구더기 꿈",
+   "category": "동물",
+   "date": "2026-12-30"
+  },
+  {
+   "keyword": "방안 에 구더기 꿈",
+   "category": "동물",
+   "date": "2026-12-30"
   }
  ],
  "failed": [
