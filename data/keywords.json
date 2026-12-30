@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "구더기꿈나오는 꿈",
-   "category": "동물",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 할머니 나오는 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 할머니 할아버지 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "돌아가신 할머니 장례식 꿈",
    "category": "사람",
    "source": "suggest",
@@ -10625,6 +10607,18 @@
    "category": "동물",
    "source": "related",
    "added": "2026-12-30"
+  },
+  {
+   "keyword": "성묘 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
+  },
+  {
+   "keyword": "돌아가신 할아버지 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
   }
  ],
  "done": [
@@ -12587,6 +12581,21 @@
    "keyword": "옷 에 구더기 꿈",
    "category": "동물",
    "date": "2026-12-30"
+  },
+  {
+   "keyword": "구더기꿈나오는 꿈",
+   "category": "동물",
+   "date": "2026-12-31"
+  },
+  {
+   "keyword": "돌아가신 할머니 나오는 꿈",
+   "category": "사람",
+   "date": "2026-12-31"
+  },
+  {
+   "keyword": "돌아가신 할머니 할아버지 꿈",
+   "category": "사람",
+   "date": "2026-12-31"
   }
  ],
  "failed": [
