@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "돌아가신 할머니 장례식 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 할머니 가 보이는 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "꿈속 에 돌아가신 할머니 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "돌아가신 할머니 꿈 아픈 꿈",
    "category": "사람",
    "source": "suggest",
@@ -10619,6 +10601,36 @@
    "category": "사람",
    "source": "related",
    "added": "2026-12-31"
+  },
+  {
+   "keyword": "상복 입는 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
+  },
+  {
+   "keyword": "빈소 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
+  },
+  {
+   "keyword": "현몽 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
+  },
+  {
+   "keyword": "이름 부르는 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
+  },
+  {
+   "keyword": "영정 사진 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2026-12-31"
   }
  ],
  "done": [
@@ -12594,6 +12606,21 @@
   },
   {
    "keyword": "돌아가신 할머니 할아버지 꿈",
+   "category": "사람",
+   "date": "2026-12-31"
+  },
+  {
+   "keyword": "돌아가신 할머니 장례식 꿈",
+   "category": "사람",
+   "date": "2026-12-31"
+  },
+  {
+   "keyword": "꿈속 에 돌아가신 할머니 꿈",
+   "category": "사람",
+   "date": "2026-12-31"
+  },
+  {
+   "keyword": "돌아가신 할머니 가 보이는 꿈",
    "category": "사람",
    "date": "2026-12-31"
   }
