@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "돌아가신 아버지 를 만나는 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "꿈 에 돌아가신 아버지 를 본 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "꿈에 돌아가신 아버지 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "돌아가신 아버지 꿈아픈 꿈",
    "category": "사람",
    "source": "suggest",
@@ -10649,6 +10631,24 @@
    "category": "사람",
    "source": "related",
    "added": "2027-01-01"
+  },
+  {
+   "keyword": "돌아가신 아버지 포옹 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-01"
+  },
+  {
+   "keyword": "산소 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-01"
+  },
+  {
+   "keyword": "명절 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-01"
   }
  ],
  "done": [
@@ -12654,6 +12654,21 @@
   },
   {
    "keyword": "돌아가신 친정 아버지 꿈",
+   "category": "사람",
+   "date": "2027-01-01"
+  },
+  {
+   "keyword": "돌아가신 아버지 를 만나는 꿈",
+   "category": "사람",
+   "date": "2027-01-01"
+  },
+  {
+   "keyword": "꿈 에 돌아가신 아버지 를 본 꿈",
+   "category": "사람",
+   "date": "2027-01-01"
+  },
+  {
+   "keyword": "꿈에 돌아가신 아버지 꿈",
    "category": "사람",
    "date": "2027-01-01"
   }
