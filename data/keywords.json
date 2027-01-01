@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "돌아가신 아버지 꿈아픈 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 아버지 꿈울었던 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 아버지 식사 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "돌아가신 어머니 가 나오는 꿈",
    "category": "사람",
    "source": "suggest",
@@ -10673,6 +10655,36 @@
    "category": "사람",
    "source": "related",
    "added": "2027-01-01"
+  },
+  {
+   "keyword": "돌아가신 어머니 꿈 우는 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-02"
+  },
+  {
+   "keyword": "아버지와 화해하는 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 어머니 밥 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-02"
+  },
+  {
+   "keyword": "아버지 산소 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-02"
+  },
+  {
+   "keyword": "아버지 병간호 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-02"
   }
  ],
  "done": [
@@ -12695,6 +12707,21 @@
    "keyword": "꿈에 돌아가신 아버지 꿈",
    "category": "사람",
    "date": "2027-01-01"
+  },
+  {
+   "keyword": "돌아가신 아버지 꿈울었던 꿈",
+   "category": "사람",
+   "date": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 아버지 식사 꿈",
+   "category": "사람",
+   "date": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 아버지 꿈아픈 꿈",
+   "category": "사람",
+   "date": "2027-01-02"
   }
  ],
  "failed": [
