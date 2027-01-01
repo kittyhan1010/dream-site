@@ -1,24 +1,6 @@
 {
  "queue": [
   {
-   "keyword": "돌아가신 어머니 가 나오는 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 어머니 가 보이는 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 어머니 가 아픈 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "돌아가신 어머니 가 주무시는 꿈",
    "category": "사람",
    "source": "suggest",
@@ -10685,6 +10667,12 @@
    "category": "사람",
    "source": "related",
    "added": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 어머니 사진 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-02"
   }
  ],
  "done": [
@@ -12720,6 +12708,21 @@
   },
   {
    "keyword": "돌아가신 아버지 꿈아픈 꿈",
+   "category": "사람",
+   "date": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 어머니 가 나오는 꿈",
+   "category": "사람",
+   "date": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 어머니 가 보이는 꿈",
+   "category": "사람",
+   "date": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 어머니 가 아픈 꿈",
    "category": "사람",
    "date": "2027-01-02"
   }
