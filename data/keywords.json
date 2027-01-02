@@ -1,19 +1,7 @@
 {
  "queue": [
   {
-   "keyword": "돌아가신 어머니 가 주무시는 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
    "keyword": "돌아가신 어머니 꿈 꿈",
-   "category": "사람",
-   "source": "suggest",
-   "added": "2026-10-17"
-  },
-  {
-   "keyword": "돌아가신 엄마 꿈",
    "category": "사람",
    "source": "suggest",
    "added": "2026-10-17"
@@ -10697,6 +10685,18 @@
    "category": "사람",
    "source": "related",
    "added": "2027-01-02"
+  },
+  {
+   "keyword": "엄마와 싸우는 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-03"
+  },
+  {
+   "keyword": "잠자는 꿈",
+   "category": "사람",
+   "source": "related",
+   "added": "2027-01-03"
   }
  ],
  "done": [
@@ -12749,6 +12749,16 @@
    "keyword": "돌아가신 어머니 가 아픈 꿈",
    "category": "사람",
    "date": "2027-01-02"
+  },
+  {
+   "keyword": "돌아가신 엄마 꿈",
+   "category": "사람",
+   "date": "2027-01-03"
+  },
+  {
+   "keyword": "돌아가신 어머니 가 주무시는 꿈",
+   "category": "사람",
+   "date": "2027-01-03"
   }
  ],
  "failed": [
